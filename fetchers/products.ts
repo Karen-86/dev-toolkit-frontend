@@ -8,7 +8,7 @@ export const urls = {
 
 export const fetchProducts = async (): Promise<ProductsApiResponse> => {
   const res = await fetch(`${urls.jsonplaceholder}/photos?_limit=10`, {
-    // cache: "no-store", // Always fetch fresh data; page equivalent: dynamic = "force-dynamic"
+    cache: "no-store", // Always fetch fresh data; page equivalent: dynamic = "force-dynamic"
     // cache: "force-cache"     // Cache the response; page equivalent: dynamic = "force-static" (not exactly equivalent)
     // next: { revalidate: 60 } // Revalidate cached data after 60 seconds; page equivalent: revalidate = 60
   });
@@ -22,7 +22,7 @@ export const fetchProducts = async (): Promise<ProductsApiResponse> => {
 
 export const fetchProduct = async ({ productId = "" }): Promise<ProductApiResponse> => {
   const res = await fetch(`${urls.jsonplaceholder}/posts/${productId}`, {
-    // cache: "no-store",
+    cache: "no-store",
   });
   // await new Promise((resolve) => setTimeout(() => resolve("_"), 3000));
 
