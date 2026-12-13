@@ -22,12 +22,12 @@ export const generateMetadata = async ({ params }: { params: Promise<{ id: strin
   };
 };
 
-export async function generateStaticParams() {
-  const { data } = await productFetchers.fetchProducts();
-  const products = data ?? [];
+// export async function generateStaticParams() {
+//   const { data } = await productFetchers.fetchProducts();
+//   const products = data ?? [];
 
-  return products.map((product) => ({id: String(product.id) }));
-}
+//   return products.map((product) => ({id: String(product.id) }));
+// }
 
 const Product = async ({ params }: { params: Promise<{ id: string }> }) => {
   const id = (await params).id;

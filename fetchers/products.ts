@@ -22,7 +22,7 @@ export const fetchProducts = async (): Promise<ProductsApiResponse> => {
 
 export const fetchProduct = async ({ productId = "" }): Promise<ProductApiResponse> => {
   const res = await fetch(`${urls.jsonplaceholder}/posts/${productId}`, {
-    cache: "no-store", // Always fetch fresh data; page equivalent: dynamic = "force-dynamic"
+    // cache: "no-store", // Always fetch fresh data; page equivalent: dynamic = "force-dynamic"
     // cache: "force-cache", // Cache the response; page equivalent: dynamic = "force-static" (not exactly equivalent)
     next: { revalidate: 60 } // Revalidate cached data after 60 seconds; page equivalent: revalidate = 60
   });
