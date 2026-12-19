@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Geist, Poppins } from "next/font/google";
 import Provider from "@/context/context";
 import { ThemeProvider } from "@/components/theme-provider/theme-provider";
+import { Toaster } from "@/components/ui/toast"
 import "@/styles/index.css";
 
 const geistSans = Geist({
@@ -53,6 +54,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <Provider>
           <ThemeProvider attribute="class" defaultTheme="system" enableSystem disableTransitionOnChange>
             {children}
+            <Toaster   />
           </ThemeProvider>
         </Provider>
       </body>

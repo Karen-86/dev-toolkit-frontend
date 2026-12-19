@@ -63,8 +63,8 @@ export const dropdownLinksComponents: { title: string; href: string; description
     description: "",
   },
   {
-    title: "Sonner",
-    href: "/components/sonner",
+    title: "Toast",
+    href: "/components/toast",
     description: "",
   },
   {
@@ -79,30 +79,30 @@ export const dropdownLinksComponents: { title: string; href: string; description
   },
 ];
 
-export const dropdownLInksHelpers: { title: string; href: string; description: string }[] = [
+export const dropdownLInksDemos: { title: string; href: string; description: string }[] = [
   {
     title: "Responsive",
-    href: "/helpers/responsive",
+    href: "/demos/responsive",
     description: "Lorem Ipsum is simply dummy text of the printing and typesetting industry. ",
   },
   {
     title: "Lazy Load",
-    href: "/helpers/lazy-load",
+    href: "/demos/lazy-load",
     description: "Lorem Ipsum is simply dummy text of the printing and typesetting industry. ",
   },
   {
-    title: "Validation & Email handling",
-    href: "/helpers/validation-and-email-handling",
+    title: "Validation & Email",
+    href: "/demos/validation-and-email",
     description: "Lorem Ipsum is simply dummy text of the printing and typesetting industry. ",
   },
   {
     title: "Content Managment System",
-    href: "/helpers/content-managment-system",
+    href: "/demos/content-managment-system",
     description: "Lorem Ipsum is simply dummy text of the printing and typesetting industry. ",
   },
   {
     title: "Pending",
-    href: "/helpers/pending",
+    href: "/demos/pending",
     description: "Lorem Ipsum is simply dummy text of the printing and typesetting industry. ",
   },
 ];

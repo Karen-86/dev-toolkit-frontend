@@ -15,7 +15,7 @@ import {
 } from "@/components/ui/navigation-menu";
 import { usePathname } from "next/navigation";
 
-import { navLinks, dropdownLinksComponents, dropdownLInksHelpers } from "./Navbar";
+import { navLinks, dropdownLinksComponents, dropdownLInksDemos } from "./Navbar";
 
 export function NavigationMenu() {
   const pathname = usePathname();
@@ -64,13 +64,13 @@ export function NavigationMenu() {
         </NavigationMenuItem>
         <NavigationMenuItem>
           <NavigationMenuTrigger
-            className={`cursor-pointer ${pathname.startsWith("/helpers") ? "text-gray-500 focus:text-gray-500 hover:!text-gray-500" : ""}`}
+            className={`cursor-pointer ${pathname.startsWith("/demos") ? "text-gray-500 focus:text-gray-500 hover:!text-gray-500" : ""}`}
           >
-            Helpers
+            Demos
           </NavigationMenuTrigger>
           <NavigationMenuContent>
             <ul className="grid w-[300px] gap-1 p-4 md:w-[400px] md:grid-cols-2 lg:w-[500px]">
-              {dropdownLInksHelpers.map((component, index) => (
+              {dropdownLInksDemos.map((component, index) => (
                 <ListItem key={index} title={component.title} href={component.href}>
                   {component.description}
                 </ListItem>

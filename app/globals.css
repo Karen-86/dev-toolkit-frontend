@@ -46,13 +46,14 @@
   --radius-2xl: calc(var(--radius) * 1.8);
   --radius-3xl: calc(var(--radius) * 2.2);
   --radius-4xl: calc(var(--radius) * 2.6);
-
+  
   /* ADDED INLINE VARIABLES */
   /* --breakpoint-4xl: 1600px; */
   /* --text-xs: 10.5px; */
   /* --color-primary-2: rgb(84, 53, 245); */
   /* --color-success: rgb(0, 128, 0); */
   --font-poppins: var(--font-poppins);
+  --font-geist-sans: var(----font-geist-sans);
 }
 
 :root {
@@ -89,7 +90,7 @@
   --sidebar-border: oklch(0.922 0 0);
   --sidebar-ring: oklch(0.708 0 0);
 
-   /* MY VARIABLES */
+  /* MY VARIABLES */
 }
 
 .dark {
@@ -159,7 +160,8 @@ html {
 
 body {
   font-family:
-    var(--font-poppins),
+    /* var(--font-poppins), */
+    var(--font-geist-sans),
     system-ui,
     -apple-system,
     BlinkMacSystemFont,
@@ -182,7 +184,7 @@ main {
 }
 
 main > section {
-  @apply py-[2rem] md:py-[3rem] lg:py-[4rem];
+  @apply py-[3rem] md:py-[4rem] lg:py-[6rem];
 }
 
 @layer utilities {

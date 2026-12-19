@@ -1,5 +1,4 @@
 import React, { ReactNode } from "react";
-import { v4 as uuidv4 } from "uuid";
 import { Accordion as UIAccordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 
 type ItemsProps = {
@@ -30,7 +29,7 @@ export function Accordion({
     <UIAccordion multiple={multiple} defaultValue={defaultValue} className={`accordion-demo ${className}`}>
       {items.map((item: any, index) => {
         return (
-          <AccordionItem className={`${itemClassName} `} value={`item-${uuidv4()}`} key={index}>
+          <AccordionItem className={`${itemClassName} `} value={`item-${index}`} key={index}>
             <AccordionTrigger className={`${triggerClassName} cursor-pointer`}>{item.trigger}</AccordionTrigger>
             <AccordionContent className={contentClassName}>{item.content}</AccordionContent>
           </AccordionItem>

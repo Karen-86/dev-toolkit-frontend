@@ -4,7 +4,7 @@ import { Button } from "../ui/button";
 import { Sheet, Accordion } from "@/components/index";
 import { Menu } from "lucide-react";
 import { usePathname } from "next/navigation";
-import { navLinks, dropdownLinksComponents, dropdownLInksHelpers } from "./Navbar";
+import { navLinks, dropdownLinksComponents, dropdownLInksDemos } from "./Navbar";
 
 export function SidebarNavigationMenu() {
   const pathname = usePathname();
@@ -65,10 +65,10 @@ export function SidebarNavigationMenu() {
                 ),
               },
               {
-                trigger: "Helpers",
+                trigger: "Demos",
                 content: (
                   <ul>
-                    {dropdownLInksHelpers.map((item, index) => {
+                    {dropdownLInksDemos.map((item, index) => {
                       const activeLink = pathname.startsWith(item.href);
                       return (
                         <Link
