@@ -11,7 +11,10 @@ const useSendEmail = () => {
   const [isLoading, setIsLoading] = useState(false);
 
   const sendEmail = ({ form }: any) => {
-    if (!SERVICE || !TEMPLATE || !PUBLIC_KEY) return
+    if (!SERVICE || !TEMPLATE || !PUBLIC_KEY) {
+      warningAlert('Email service is not configured. Please try again later.')
+      return
+    } 
 
     setIsLoading(true);
 
